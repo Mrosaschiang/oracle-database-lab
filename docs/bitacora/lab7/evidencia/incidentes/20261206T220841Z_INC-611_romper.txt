@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E056 hora=2026-12-06T22:08:41Z origen=t6/INC-611_romper
+== EVIDENCIA contenedor=0374ce7d4e7f dbid=1509902213 arranque=2026-12-06T21:43:11 scn=7297412
+== INC-611 · romper · alumno E056 · semilla 56
+
+Session altered.
+
+Roto: el listado de clientes por ciudad y comunidad estima mal (mira tu ciudad en la primera línea de verificar).

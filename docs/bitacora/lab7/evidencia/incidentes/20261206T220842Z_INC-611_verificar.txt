@@ -1,0 +1,9 @@
+== EVIDENCIA alumno=E056 hora=2026-12-06T22:08:42Z origen=t6/INC-611_verificar
+== EVIDENCIA contenedor=0374ce7d4e7f dbid=1509902213 arranque=2026-12-06T21:43:11 scn=7297434
+== INC-611 · verificar · alumno E056 · semilla 56
+
+Session altered.
+
+OK    Incidente INC-611 roto para E056 (semilla 56) el 2026-12-06 22:08 · listado de Ciudad1268 / COM11
+FALLO Clientes estimados en Ciudad1268 / COM11: 3 (reales 60)
+FALLO Existe la extensión (CIUDAD, COMUNIDAD) con estadísticas
