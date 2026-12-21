@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E056 hora=2026-12-21T20:34:34Z origen=t8/INC-806_verificar
+== EVIDENCIA contenedor=0374ce7d4e7f dbid=1509902213 arranque=2026-12-21T20:32:15 scn=9359888
+== INC-806 · verificar · alumno E056 · semilla 56
+OK    Incidente INC-806 roto para E056 (semilla 56) el 2026-12-21 20:33 · cuenta 456
+   Tres ingresos de 100 sobre 1000 en la cuenta 456: saldo 1300 (debe ser 1300)
+OK    saldo de la cuenta 456 tras tres ingresos simultáneos de 100 (1300)
